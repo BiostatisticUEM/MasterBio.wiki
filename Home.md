@@ -13,7 +13,7 @@ CEP 87.020-900 – Avenida Colombo, 5790, Maringá – PR
 
 # Atividades
 -------------------------------
-* Aula de Bioestatística do dia 24/03 será das 08:00 ao 12:00
+* Aula de Bioestatística do dia **24/03** será das **08:00 ao 12:00**
 
 * Exercícios do capítulo 3 do livro do Pagano é para entregar impresso **dia 29/03**
 
